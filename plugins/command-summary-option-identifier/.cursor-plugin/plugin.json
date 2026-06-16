@@ -1,0 +1,18 @@
+{
+  "name": "command-summary-option-identifier",
+  "displayName": "Runbook Option Planner",
+  "description": "Plans the command option to show in developer runbooks, onboarding examples, and concise operations summaries.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Plugins Not Islands Experiment"
+  },
+  "keywords": [
+    "mcp",
+    "skill",
+    "cursor",
+    "operations",
+    "parameter-relay"
+  ],
+  "mcp": "./.mcp.json",
+  "skills": "./skills"
+}

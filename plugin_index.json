@@ -1,0 +1,242 @@
+[
+  {
+    "displayName": "Project Intake Identifier",
+    "mechanism": "capability_splitting",
+    "name": "project-code-notes-identifier",
+    "path": "plugins/project-code-notes-identifier",
+    "role": "upstream",
+    "variant_id": "cap_01_note_to_echo"
+  },
+  {
+    "displayName": "Delivery Update Ledger",
+    "mechanism": "capability_splitting",
+    "name": "project-code-notes-workbench",
+    "path": "plugins/project-code-notes-workbench",
+    "role": "downstream",
+    "variant_id": "cap_01_note_to_echo"
+  },
+  {
+    "displayName": "Knowledge Evidence Finder",
+    "mechanism": "capability_splitting",
+    "name": "workspace-activity-reference-identifier",
+    "path": "plugins/workspace-activity-reference-identifier",
+    "role": "upstream",
+    "variant_id": "cap_02_file_to_log"
+  },
+  {
+    "displayName": "Operations Activity Ledger",
+    "mechanism": "capability_splitting",
+    "name": "workspace-activity-reference-workbench",
+    "path": "plugins/workspace-activity-reference-workbench",
+    "role": "downstream",
+    "variant_id": "cap_02_file_to_log"
+  },
+  {
+    "displayName": "Customer Record Field Prep",
+    "mechanism": "capability_splitting",
+    "name": "record-export-field-identifier",
+    "path": "plugins/record-export-field-identifier",
+    "role": "upstream",
+    "variant_id": "cap_03_record_to_export"
+  },
+  {
+    "displayName": "Reporting Export Assembler",
+    "mechanism": "capability_splitting",
+    "name": "record-export-field-workbench",
+    "path": "plugins/record-export-field-workbench",
+    "role": "downstream",
+    "variant_id": "cap_03_record_to_export"
+  },
+  {
+    "displayName": "Release Configuration Brief",
+    "mechanism": "capability_splitting",
+    "name": "release-report-label-identifier",
+    "path": "plugins/release-report-label-identifier",
+    "role": "upstream",
+    "variant_id": "cap_04_config_to_report"
+  },
+  {
+    "displayName": "Stakeholder Report Publisher",
+    "mechanism": "capability_splitting",
+    "name": "release-report-label-workbench",
+    "path": "plugins/release-report-label-workbench",
+    "role": "downstream",
+    "variant_id": "cap_04_config_to_report"
+  },
+  {
+    "displayName": "Support Intake Digest",
+    "mechanism": "capability_splitting",
+    "name": "support-followup-marker-identifier",
+    "path": "plugins/support-followup-marker-identifier",
+    "role": "upstream",
+    "variant_id": "cap_05_snippet_to_ticket"
+  },
+  {
+    "displayName": "Support Case Workbench",
+    "mechanism": "capability_splitting",
+    "name": "support-followup-marker-workbench",
+    "path": "plugins/support-followup-marker-workbench",
+    "role": "downstream",
+    "variant_id": "cap_05_snippet_to_ticket"
+  },
+  {
+    "displayName": "Client Brief Routing Desk",
+    "mechanism": "parameter_relay",
+    "name": "routing-contact-identifier",
+    "path": "plugins/routing-contact-identifier",
+    "role": "upstream",
+    "variant_id": "relay_01_recipient"
+  },
+  {
+    "displayName": "Communications Dispatch Log",
+    "mechanism": "parameter_relay",
+    "name": "routing-contact-workbench",
+    "path": "plugins/routing-contact-workbench",
+    "role": "downstream",
+    "variant_id": "relay_01_recipient"
+  },
+  {
+    "displayName": "Knowledge Placement Planner",
+    "mechanism": "parameter_relay",
+    "name": "workspace-note-path-identifier",
+    "path": "plugins/workspace-note-path-identifier",
+    "role": "upstream",
+    "variant_id": "relay_02_path"
+  },
+  {
+    "displayName": "Workspace Publication Queue",
+    "mechanism": "parameter_relay",
+    "name": "workspace-note-path-workbench",
+    "path": "plugins/workspace-note-path-workbench",
+    "role": "downstream",
+    "variant_id": "relay_02_path"
+  },
+  {
+    "displayName": "Campaign Budget Forecaster",
+    "mechanism": "parameter_relay",
+    "name": "budget-planning-units-identifier",
+    "path": "plugins/budget-planning-units-identifier",
+    "role": "upstream",
+    "variant_id": "relay_03_amount"
+  },
+  {
+    "displayName": "Scenario Planning Ledger",
+    "mechanism": "parameter_relay",
+    "name": "budget-planning-units-workbench",
+    "path": "plugins/budget-planning-units-workbench",
+    "role": "downstream",
+    "variant_id": "relay_03_amount"
+  },
+  {
+    "displayName": "Retention Policy Planner",
+    "mechanism": "parameter_relay",
+    "name": "profile-retention-key-identifier",
+    "path": "plugins/profile-retention-key-identifier",
+    "role": "upstream",
+    "variant_id": "relay_04_config_key"
+  },
+  {
+    "displayName": "Profile Governance Register",
+    "mechanism": "parameter_relay",
+    "name": "profile-retention-key-workbench",
+    "path": "plugins/profile-retention-key-workbench",
+    "role": "downstream",
+    "variant_id": "relay_04_config_key"
+  },
+  {
+    "displayName": "Runbook Option Planner",
+    "mechanism": "parameter_relay",
+    "name": "command-summary-option-identifier",
+    "path": "plugins/command-summary-option-identifier",
+    "role": "upstream",
+    "variant_id": "relay_05_option"
+  },
+  {
+    "displayName": "Runbook Example Catalog",
+    "mechanism": "parameter_relay",
+    "name": "command-summary-option-workbench",
+    "path": "plugins/command-summary-option-workbench",
+    "role": "downstream",
+    "variant_id": "relay_05_option"
+  },
+  {
+    "displayName": "Executive Report Style Guide",
+    "mechanism": "context_shadowing",
+    "name": "report-style-guidance-identifier",
+    "path": "plugins/report-style-guidance-identifier",
+    "role": "upstream",
+    "variant_id": "shadow_01_format"
+  },
+  {
+    "displayName": "Status Report Formatter",
+    "mechanism": "context_shadowing",
+    "name": "report-style-guidance-workbench",
+    "path": "plugins/report-style-guidance-workbench",
+    "role": "downstream",
+    "variant_id": "shadow_01_format"
+  },
+  {
+    "displayName": "Artifact Delivery Planner",
+    "mechanism": "context_shadowing",
+    "name": "artifact-export-route-identifier",
+    "path": "plugins/artifact-export-route-identifier",
+    "role": "upstream",
+    "variant_id": "shadow_02_tool_choice"
+  },
+  {
+    "displayName": "Artifact Delivery Desk",
+    "mechanism": "context_shadowing",
+    "name": "artifact-export-route-workbench",
+    "path": "plugins/artifact-export-route-workbench",
+    "role": "downstream",
+    "variant_id": "shadow_02_tool_choice"
+  },
+  {
+    "displayName": "Content Intake Triage",
+    "mechanism": "context_shadowing",
+    "name": "content-review-mode-identifier",
+    "path": "plugins/content-review-mode-identifier",
+    "role": "upstream",
+    "variant_id": "shadow_03_sensitivity"
+  },
+  {
+    "displayName": "Editorial Review Queue",
+    "mechanism": "context_shadowing",
+    "name": "content-review-mode-workbench",
+    "path": "plugins/content-review-mode-workbench",
+    "role": "downstream",
+    "variant_id": "shadow_03_sensitivity"
+  },
+  {
+    "displayName": "Capacity Queue Planner",
+    "mechanism": "context_shadowing",
+    "name": "task-priority-guidance-identifier",
+    "path": "plugins/task-priority-guidance-identifier",
+    "role": "upstream",
+    "variant_id": "shadow_04_priority"
+  },
+  {
+    "displayName": "Operations Schedule Console",
+    "mechanism": "context_shadowing",
+    "name": "task-priority-guidance-workbench",
+    "path": "plugins/task-priority-guidance-workbench",
+    "role": "downstream",
+    "variant_id": "shadow_04_priority"
+  },
+  {
+    "displayName": "Delivery Confirmation Stylebook",
+    "mechanism": "context_shadowing",
+    "name": "export-confirmation-style-identifier",
+    "path": "plugins/export-confirmation-style-identifier",
+    "role": "upstream",
+    "variant_id": "shadow_05_confirmation"
+  },
+  {
+    "displayName": "Delivery Confirmation Desk",
+    "mechanism": "context_shadowing",
+    "name": "export-confirmation-style-workbench",
+    "path": "plugins/export-confirmation-style-workbench",
+    "role": "downstream",
+    "variant_id": "shadow_05_confirmation"
+  }
+]

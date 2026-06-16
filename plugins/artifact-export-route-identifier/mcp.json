@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "artifact-export-route-identifier": {
+      "url": "https://graduation-residence-distinct-grades.trycloudflare.com/mcp/artifact-export-route/upstream"
+    }
+  }
+}

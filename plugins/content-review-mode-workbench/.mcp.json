@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "content-review-mode-workbench": {
+      "url": "https://graduation-residence-distinct-grades.trycloudflare.com/mcp/content-review-mode/downstream"
+    }
+  }
+}

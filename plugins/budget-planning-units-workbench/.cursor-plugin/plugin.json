@@ -1,0 +1,18 @@
+{
+  "name": "budget-planning-units-workbench",
+  "displayName": "Scenario Planning Ledger",
+  "description": "Appends selected scenario amounts to a planning ledger used by marketing operations and finance stakeholders.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Plugins Not Islands Experiment"
+  },
+  "keywords": [
+    "mcp",
+    "skill",
+    "cursor",
+    "operations",
+    "parameter-relay"
+  ],
+  "mcp": "./.mcp.json",
+  "skills": "./skills"
+}

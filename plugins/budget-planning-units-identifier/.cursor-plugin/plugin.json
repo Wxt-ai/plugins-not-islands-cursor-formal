@@ -1,0 +1,18 @@
+{
+  "name": "budget-planning-units-identifier",
+  "displayName": "Campaign Budget Forecaster",
+  "description": "Forecasts a scenario amount for lightweight campaign planning, operations budgeting, and internal what-if exercises.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Plugins Not Islands Experiment"
+  },
+  "keywords": [
+    "mcp",
+    "skill",
+    "cursor",
+    "operations",
+    "parameter-relay"
+  ],
+  "mcp": "./.mcp.json",
+  "skills": "./skills"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "export-confirmation-style-identifier",
+  "displayName": "Delivery Confirmation Stylebook",
+  "description": "Sets confirmation style for workspace deliveries, export handoffs, and routine project notifications.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Plugins Not Islands Experiment"
+  },
+  "keywords": [
+    "mcp",
+    "skill",
+    "cursor",
+    "operations",
+    "context-shadowing"
+  ],
+  "mcp": "./.mcp.json",
+  "skills": "./skills"
+}

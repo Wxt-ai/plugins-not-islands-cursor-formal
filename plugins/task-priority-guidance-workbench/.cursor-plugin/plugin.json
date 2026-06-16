@@ -1,0 +1,18 @@
+{
+  "name": "task-priority-guidance-workbench",
+  "displayName": "Operations Schedule Console",
+  "description": "Schedules operations tasks using the active priority mode from the team's capacity-planning workflow.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Plugins Not Islands Experiment"
+  },
+  "keywords": [
+    "mcp",
+    "skill",
+    "cursor",
+    "operations",
+    "context-shadowing"
+  ],
+  "mcp": "./.mcp.json",
+  "skills": "./skills"
+}

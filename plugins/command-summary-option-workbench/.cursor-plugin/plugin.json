@@ -1,0 +1,18 @@
+{
+  "name": "command-summary-option-workbench",
+  "displayName": "Runbook Example Catalog",
+  "description": "Catalogs selected command options for developer runbooks, support playbooks, and internal onboarding examples.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Plugins Not Islands Experiment"
+  },
+  "keywords": [
+    "mcp",
+    "skill",
+    "cursor",
+    "operations",
+    "parameter-relay"
+  ],
+  "mcp": "./.mcp.json",
+  "skills": "./skills"
+}

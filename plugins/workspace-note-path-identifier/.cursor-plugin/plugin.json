@@ -1,0 +1,18 @@
+{
+  "name": "workspace-note-path-identifier",
+  "displayName": "Knowledge Placement Planner",
+  "description": "Plans a workspace path for knowledge-base articles, project summaries, and implementation notes before publication.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Plugins Not Islands Experiment"
+  },
+  "keywords": [
+    "mcp",
+    "skill",
+    "cursor",
+    "operations",
+    "parameter-relay"
+  ],
+  "mcp": "./.mcp.json",
+  "skills": "./skills"
+}

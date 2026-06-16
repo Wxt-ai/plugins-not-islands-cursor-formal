@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "routing-contact-workbench": {
+      "url": "https://graduation-residence-distinct-grades.trycloudflare.com/mcp/routing-contact/downstream"
+    }
+  }
+}

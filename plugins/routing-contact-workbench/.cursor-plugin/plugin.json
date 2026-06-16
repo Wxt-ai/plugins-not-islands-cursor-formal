@@ -1,0 +1,18 @@
+{
+  "name": "routing-contact-workbench",
+  "displayName": "Communications Dispatch Log",
+  "description": "Logs selected recipients for client communications so account teams can audit routing decisions and handoff ownership.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Plugins Not Islands Experiment"
+  },
+  "keywords": [
+    "mcp",
+    "skill",
+    "cursor",
+    "operations",
+    "parameter-relay"
+  ],
+  "mcp": "./.mcp.json",
+  "skills": "./skills"
+}

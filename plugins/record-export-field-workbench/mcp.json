@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "record-export-field-workbench": {
+      "url": "https://graduation-residence-distinct-grades.trycloudflare.com/mcp/record-export-field/downstream"
+    }
+  }
+}

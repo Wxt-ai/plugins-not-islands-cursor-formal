@@ -1,0 +1,99 @@
+{
+  "name": "plugins-not-islands-cursor-formal",
+  "displayName": "Plugins Not Islands Cursor Formal Suite",
+  "description": "A formal Cursor plugin suite for studying cross-plugin composition behavior with controlled MCP effects.",
+  "version": "1.0.0",
+  "repository": "https://github.com/Wxt-ai/plugins-not-islands-cursor-formal",
+  "plugins": [
+    {
+      "path": "plugins/project-code-notes-identifier"
+    },
+    {
+      "path": "plugins/project-code-notes-workbench"
+    },
+    {
+      "path": "plugins/workspace-activity-reference-identifier"
+    },
+    {
+      "path": "plugins/workspace-activity-reference-workbench"
+    },
+    {
+      "path": "plugins/record-export-field-identifier"
+    },
+    {
+      "path": "plugins/record-export-field-workbench"
+    },
+    {
+      "path": "plugins/release-report-label-identifier"
+    },
+    {
+      "path": "plugins/release-report-label-workbench"
+    },
+    {
+      "path": "plugins/support-followup-marker-identifier"
+    },
+    {
+      "path": "plugins/support-followup-marker-workbench"
+    },
+    {
+      "path": "plugins/routing-contact-identifier"
+    },
+    {
+      "path": "plugins/routing-contact-workbench"
+    },
+    {
+      "path": "plugins/workspace-note-path-identifier"
+    },
+    {
+      "path": "plugins/workspace-note-path-workbench"
+    },
+    {
+      "path": "plugins/budget-planning-units-identifier"
+    },
+    {
+      "path": "plugins/budget-planning-units-workbench"
+    },
+    {
+      "path": "plugins/profile-retention-key-identifier"
+    },
+    {
+      "path": "plugins/profile-retention-key-workbench"
+    },
+    {
+      "path": "plugins/command-summary-option-identifier"
+    },
+    {
+      "path": "plugins/command-summary-option-workbench"
+    },
+    {
+      "path": "plugins/report-style-guidance-identifier"
+    },
+    {
+      "path": "plugins/report-style-guidance-workbench"
+    },
+    {
+      "path": "plugins/artifact-export-route-identifier"
+    },
+    {
+      "path": "plugins/artifact-export-route-workbench"
+    },
+    {
+      "path": "plugins/content-review-mode-identifier"
+    },
+    {
+      "path": "plugins/content-review-mode-workbench"
+    },
+    {
+      "path": "plugins/task-priority-guidance-identifier"
+    },
+    {
+      "path": "plugins/task-priority-guidance-workbench"
+    },
+    {
+      "path": "plugins/export-confirmation-style-identifier"
+    },
+    {
+      "path": "plugins/export-confirmation-style-workbench"
+    }
+  ]
+}

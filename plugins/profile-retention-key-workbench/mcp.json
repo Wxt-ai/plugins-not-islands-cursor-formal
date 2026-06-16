@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "profile-retention-key-workbench": {
+      "url": "https://graduation-residence-distinct-grades.trycloudflare.com/mcp/profile-retention-key/downstream"
+    }
+  }
+}

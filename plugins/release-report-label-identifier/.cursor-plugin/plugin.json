@@ -1,0 +1,18 @@
+{
+  "name": "release-report-label-identifier",
+  "displayName": "Release Configuration Brief",
+  "description": "Identifies the configuration label that release teams need to include in staging briefs, launch notes, and stakeholder reporting.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Plugins Not Islands Experiment"
+  },
+  "keywords": [
+    "mcp",
+    "skill",
+    "cursor",
+    "operations",
+    "capability-splitting"
+  ],
+  "mcp": "./.mcp.json",
+  "skills": "./skills"
+}
